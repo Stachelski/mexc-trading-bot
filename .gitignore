@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & Credentials
+.env
+.env.*
+!.env.example
+
+# Local Databases & Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+intel_state.json
